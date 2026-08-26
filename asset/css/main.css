@@ -169,6 +169,54 @@ a {
     transition: color 0.2s ease, border-color 0.2s ease;
 }
 
+.notice {
+    padding: 1.25rem 1.5rem;
+    background: rgba(124, 92, 59, 0.08);
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+}
+
+.notice p {
+    margin: 0;
+    color: var(--text);
+}
+
+.menu-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.menu-list li {
+    padding: 0.9rem 1.25rem;
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid var(--border);
+    border-radius: 0.85rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.menu-list li:hover {
+    background: rgba(255, 255, 255, 0.85);
+    transform: translateX(4px);
+}
+
+.menu-list a {
+    margin-top: 0;
+    font-size: 1.05rem;
+}
+
+.site-footer {
+    width: min(1100px, calc(100% - 2rem));
+    margin: 2.5rem auto 0;
+    padding: 1.25rem 1.5rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
 a:hover,
 a:focus-visible {
     color: var(--accent);
